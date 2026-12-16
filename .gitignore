@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.log
+*.duckdb
+data/generated/*
+!data/generated/.gitkeep
